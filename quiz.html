@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kuis IPS — Pameran Medali</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="halaman-kuis">
+<div class="loading-screen" id="loading-screen" role="status" aria-live="polite">
+  <div class="orbit-loader" aria-hidden="true">
+    <div class="orbit-loader__core">IPS</div>
+    <div class="orbit-loader__orbit"><span>MEDALI • IPS • 2026 •</span></div>
+  </div>
+  <p class="loading-screen__label">Menyiapkan kuis</p>
+</div>
+<div class="gerbang kuis-gerbang" id="gerbang-kuis" role="dialog" aria-modal="true" aria-labelledby="g-judul-kuis">
+  <div class="pintu kiri" aria-hidden="true"><span class="kata">Kuis</span></div>
+  <div class="pintu kanan" aria-hidden="true"><span class="kata">Kuis</span></div>
+  <div class="tengah">
+    <div class="isi">
+      <div class="coin lg" aria-hidden="true">?</div>
+      <p class="gerbang-label">Pameran Medali Ekskul IPS</p>
+      <h1 id="g-judul-kuis" class="disp">Masuk ke Kuis IPS</h1>
+      <p class="g-petunjuk">10 soal acak dari bank soal IPS.</p>
+      <button class="btn" id="masuk-kuis" type="button">Mulai Kuis</button>
+      <p class="g-petunjuk">Klik Mulai Kuis atau tekan Enter.</p>
+    </div>
+  </div>
+</div>
+
+<header class="nav side-nav" id="site-nav">
+  <div class="side-nav__rail">
+    <a class="side-brand" href="index.html" aria-label="Kembali ke beranda Medali IPS"><span class="side-brand__mark" aria-hidden="true">MI</span><span class="side-brand__name">Medali IPS</span></a>
+    <button class="side-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Buka navigasi"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+  </div>
+  <nav class="side-nav__panel" id="nav-panel" aria-label="Navigasi utama">
+    <p class="side-nav__eyebrow">Pameran 2026</p>
+    <button class="nav-accordion-toggle" id="nav-accordion-toggle" type="button" aria-expanded="true" aria-controls="nav-accordion-panel">Jelajah <span aria-hidden="true">+</span></button>
+    <div class="nav-accordion-panel" id="nav-accordion-panel">
+      <a href="index.html#rak-medali">Rak 3D</a>
+      <a href="index.html#koleksi">Koleksi</a>
+      <a href="quiz.html" aria-current="page">Kuis IPS</a>
+    </div>
+    <a class="quiz-back side-nav__pause" href="index.html">Kembali ke pameran</a>
+  </nav>
+</header>
+
+<main class="quiz-page-main">
+  <section class="quiz-shell" aria-labelledby="judul-kuis">
+    <div class="quiz-page-title">
+      <p class="eyebrow">Pameran Medali Ekskul IPS</p>
+      <h1 id="judul-kuis" class="disp" tabindex="-1">Uji pengetahuanmu.</h1>
+      <p>Jawab 10 soal yang dipilih secara acak dari data kuis.</p>
+    </div>
+    <div class="quiz" id="quiz" aria-live="polite"></div>
+  </section>
+</main>
+
+<script src="data.js"></script>
+<script src="quiz.js"></script>
+<script src="site-effects.js"></script>
+</body>
+</html>
