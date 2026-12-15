@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kuis IPS | Pameran Medali</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="halaman-kuis">
+<div class="loading-screen" id="loading-screen" role="status" aria-live="polite">
+  <div class="text-rotation">Memuat kuis</div>
+</div>
+<a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+<header class="nav side-nav" id="site-nav">
+  <div class="side-nav__rail">
+    <a class="side-brand" href="index.html" aria-label="Kembali ke beranda Medali IPS"><span class="side-brand__mark" aria-hidden="true">MI</span><span class="side-brand__name">Medali IPS</span></a>
+    <button class="side-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Buka navigasi"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+  </div>
+  <nav class="side-nav__panel" id="nav-panel" aria-label="Navigasi utama">
+    <p class="side-nav__eyebrow">Jelajahi Pameran</p>
+    <a class="side-choice" href="index.html#rak-medali"><span aria-hidden="true">◉</span>Rak 3D</a>
+    <a class="side-choice" href="index.html#koleksi"><span aria-hidden="true">▦</span>Koleksi</a>
+    <a class="side-choice" href="quiz.html" aria-current="page"><span aria-hidden="true">✳</span>Kuis IPS</a>
+    <a class="quiz-back side-nav__pause" href="index.html">Kembali ke pameran</a>
+  </nav>
+</header>
+
+<main class="quiz-page-main" id="main-content">
+  <section class="quiz-shell materi-view" id="materi-view" aria-labelledby="judul-materi">
+    <div class="quiz-page-title">
+      <p class="eyebrow">Sebelum kuis</p>
+      <h1 id="judul-materi" class="disp" tabindex="-1">Materi belajar IPS.</h1>
+      <p>Baca rangkuman Geografi, Sosiologi, dan Sejarah berikut sebelum mengerjakan 10 soal acak.</p>
+    </div>
+
+    <div class="materi-list">
+      <details class="materi-bab" open>
+        <summary><span>BAB 1</span><strong>Geografi</strong><small>Soal 1–4 dan 11–14</small></summary>
+        <div class="materi-content">
+          <article class="materi-topic">
+            <h2>1. Letak dan konektivitas wilayah</h2>
+            <h3>Letak geografis</h3>
+            <p>Letak geografis adalah posisi suatu wilayah berdasarkan kenyataannya di permukaan bumi dan hubungannya dengan wilayah lain. Indonesia terletak di antara Benua Asia dan Australia serta Samudra Hindia dan Samudra Pasifik.</p>
+            <p>Dampaknya: Indonesia menjadi jalur perdagangan internasional, memiliki keragaman budaya, mempunyai posisi strategis dalam pelayaran, dan dipengaruhi angin muson yang berkaitan dengan pergantian musim.</p>
+            <h3>Konektivitas wilayah</h3>
+            <p>Konektivitas adalah tingkat keterhubungan antarwilayah melalui transportasi, komunikasi, dan infrastruktur. Contohnya jalan tol, jembatan, pelabuhan, bandara, dan jaringan internet.</p>
+            <div class="materi-table-wrap"><table class="materi-table"><thead><tr><th>Dampak</th><th>Penjelasan</th></tr></thead><tbody><tr><td>Ekonomi</td><td>Distribusi barang lebih cepat.</td></tr><tr><td>Sosial</td><td>Interaksi masyarakat meningkat.</td></tr><tr><td>Pendidikan</td><td>Akses pendidikan lebih mudah.</td></tr><tr><td>Perdagangan</td><td>Jangkauan pasar semakin luas.</td></tr></tbody></table></div>
+            <p class="materi-note"><strong>Contoh:</strong> desa yang tanahnya subur tetapi akses jalannya buruk akan sulit berkembang karena hasil pertanian sulit didistribusikan ke pasar.</p>
+          </article>
+          <article class="materi-topic">
+            <h2>2. Kondisi geografis dan kegiatan ekonomi</h2>
+            <div class="materi-columns"><div><h3>Pegunungan</h3><ul><li>Pertanian sayuran.</li><li>Perkebunan teh dan kopi.</li><li>Peternakan.</li><li>Pariwisata alam.</li></ul></div><div><h3>Pesisir</h3><ul><li>Perikanan.</li><li>Tambak garam.</li><li>Budidaya rumput laut.</li><li>Wisata bahari.</li></ul></div><div><h3>Dataran rendah</h3><ul><li>Pertanian padi.</li><li>Perdagangan.</li><li>Industri.</li><li>Permukiman.</li></ul></div></div>
+            <p>Faktor geografis yang memengaruhi kegiatan ekonomi adalah iklim, topografi, kesuburan tanah, ketersediaan sumber daya alam, dan lokasi.</p>
+          </article>
+          <article class="materi-topic">
+            <h2>3. Urbanisasi dan perubahan penggunaan lahan</h2>
+            <p>Urbanisasi adalah perpindahan penduduk dari desa menuju kota. Faktor pendorong dari desa antara lain lapangan kerja terbatas, fasilitas pendidikan dan kesehatan kurang memadai, serta pendapatan relatif rendah. Faktor penarik kota antara lain banyak pekerjaan, fasilitas lebih lengkap, dan peluang ekonomi lebih beragam.</p>
+            <div class="materi-table-wrap"><table class="materi-table"><thead><tr><th>Dampak positif</th><th>Dampak negatif</th></tr></thead><tbody><tr><td>Tenaga kerja bertambah</td><td>Kepadatan penduduk</td></tr><tr><td>Ekonomi kota berkembang</td><td>Pengangguran</td></tr><tr><td>Perdagangan meningkat</td><td>Permukiman kumuh</td></tr><tr><td>Peluang usaha bertambah</td><td>Kemacetan</td></tr></tbody></table></div>
+            <p>Alih fungsi lahan adalah perubahan fungsi lahan, misalnya sawah menjadi kawasan industri atau perumahan. Dampaknya dapat berupa berkurangnya lahan pertanian, produksi pangan menurun, daerah resapan berkurang, dan risiko banjir meningkat.</p>
+          </article>
+          <article class="materi-topic">
+            <h2>4. Bencana alam, mitigasi, dan adaptasi</h2>
+            <div class="materi-table-wrap"><table class="materi-table"><thead><tr><th>Istilah</th><th>Pengertian</th></tr></thead><tbody><tr><td>Mitigasi</td><td>Upaya mengurangi risiko bencana sebelum terjadi.</td></tr><tr><td>Adaptasi</td><td>Penyesuaian terhadap kondisi atau ancaman bencana.</td></tr><tr><td>Rehabilitasi</td><td>Pemulihan fasilitas dan kehidupan setelah bencana.</td></tr><tr><td>Rekonstruksi</td><td>Pembangunan kembali sarana dan prasarana setelah bencana.</td></tr></tbody></table></div>
+            <p>Rumah tahan gempa adalah contoh mitigasi, tanaman tahan kekeringan adalah adaptasi, memperbaiki sekolah rusak adalah rehabilitasi, dan membangun kembali jembatan hancur adalah rekonstruksi.</p>
+            <p class="materi-note"><strong>Hubungan lingkungan dan bencana:</strong> penebangan hutan di hulu mengurangi vegetasi dan kemampuan tanah menyerap air sehingga risiko banjir dan erosi meningkat.</p>
+          </article>
+        </div>
+      </details>
+
+      <details class="materi-bab">
+        <summary><span>BAB 2</span><strong>Sosiologi</strong><small>Soal 5–10</small></summary>
+        <div class="materi-content">
+          <article class="materi-topic"><h2>1. Proses sosial asosiatif dan disosiatif</h2><p>Interaksi sosial adalah hubungan timbal balik antarindividu maupun antarkelompok.</p><div class="materi-table-wrap"><table class="materi-table"><thead><tr><th>Bentuk</th><th>Pengertian</th><th>Contoh</th></tr></thead><tbody><tr><td>Kerja sama</td><td>Usaha bersama mencapai tujuan.</td><td>Gotong royong</td></tr><tr><td>Akomodasi</td><td>Usaha meredakan pertentangan.</td><td>Mediasi</td></tr><tr><td>Asimilasi</td><td>Peleburan budaya menjadi budaya baru.</td><td>Ciri budaya asal hilang</td></tr><tr><td>Akulturasi</td><td>Perpaduan tanpa menghilangkan unsur asli.</td><td>Arsitektur masjid kuno</td></tr><tr><td>Persaingan</td><td>Memperoleh sesuatu tanpa kekerasan.</td><td>Persaingan bisnis</td></tr><tr><td>Kontravensi</td><td>Pertentangan tersembunyi.</td><td>Menyebarkan ketidaksetujuan</td></tr><tr><td>Konflik</td><td>Pertentangan terbuka.</td><td>Tawuran antarkelompok</td></tr></tbody></table></div><p class="materi-note">Persaingan tidak selalu menghasilkan konflik dan dapat berlangsung secara sehat.</p></article>
+          <article class="materi-topic"><h2>2. Lembaga sosial</h2><p>Lembaga sosial adalah sistem norma dan aturan yang dibentuk untuk memenuhi kebutuhan masyarakat.</p><div class="materi-table-wrap"><table class="materi-table"><thead><tr><th>Lembaga</th><th>Fungsi</th><th>Contoh</th></tr></thead><tbody><tr><td>Keluarga</td><td>Pendidikan awal dan sosialisasi.</td><td>Sopan santun</td></tr><tr><td>Pendidikan</td><td>Ilmu dan keterampilan.</td><td>Sekolah</td></tr><tr><td>Agama</td><td>Nilai agama dalam kehidupan.</td><td>Tempat ibadah</td></tr><tr><td>Ekonomi</td><td>Produksi dan distribusi.</td><td>Pasar</td></tr><tr><td>Politik</td><td>Kekuasaan dan pemerintahan.</td><td>Pemerintah</td></tr></tbody></table></div><p>Keluarga adalah agen sosialisasi primer karena menjadi lingkungan pertama untuk mempelajari nilai, norma, tanggung jawab, kejujuran, dan cara berinteraksi.</p></article>
+          <article class="materi-topic"><h2>3. Mobilitas sosial</h2><p>Mobilitas sosial adalah perpindahan kedudukan atau status sosial seseorang maupun kelompok.</p><ul><li><strong>Horizontal:</strong> perpindahan status sederajat, misalnya guru pindah sekolah dengan jabatan sama.</li><li><strong>Vertikal naik (social climbing):</strong> status meningkat, misalnya staf menjadi manajer.</li><li><strong>Vertikal turun (social sinking):</strong> status menurun, misalnya manajer menjadi staf.</li></ul><p>Faktornya meliputi pendidikan, kemampuan, keterampilan, kondisi ekonomi, kesempatan kerja, dan struktur masyarakat.</p></article>
+          <article class="materi-topic"><h2>4. Keberagaman, diskriminasi, dan integrasi sosial</h2><p>Indonesia memiliki keberagaman suku, agama, ras, bahasa, dan budaya.</p><div class="materi-table-wrap"><table class="materi-table"><thead><tr><th>Istilah</th><th>Pengertian</th></tr></thead><tbody><tr><td>Toleransi</td><td>Menghargai perbedaan.</td></tr><tr><td>Diskriminasi</td><td>Perlakuan tidak adil berdasarkan identitas.</td></tr><tr><td>Prasangka</td><td>Penilaian sebelum mengetahui fakta.</td></tr><tr><td>Integrasi sosial</td><td>Penyatuan berbagai kelompok.</td></tr><tr><td>Konflik sosial</td><td>Pertentangan antarindividu atau kelompok.</td></tr></tbody></table></div><p>Integrasi dapat ditingkatkan dengan menghormati perbedaan, musyawarah, menghindari diskriminasi, gotong royong, dan menjunjung persatuan.</p></article>
+          <article class="materi-topic"><h2>5. Modernisasi, globalisasi, dan digitalisasi</h2><div class="materi-table-wrap"><table class="materi-table"><thead><tr><th>Konsep</th><th>Pengertian</th><th>Contoh</th></tr></thead><tbody><tr><td>Modernisasi</td><td>Perubahan menuju kehidupan modern.</td><td>Mesin pertanian</td></tr><tr><td>Globalisasi</td><td>Hubungan antarnegara semakin luas.</td><td>Perdagangan internasional</td></tr><tr><td>Digitalisasi</td><td>Penggunaan teknologi digital.</td><td>Pembayaran QRIS</td></tr></tbody></table></div><p>Dampak positifnya adalah informasi mudah diperoleh, komunikasi cepat, perdagangan luas, pendidikan daring, dan produktivitas meningkat. Dampak negatifnya antara lain ketergantungan teknologi, berita palsu, lunturnya budaya lokal, persaingan ekonomi, dan kejahatan siber.</p></article>
+        </div>
+      </details>
+
+      <details class="materi-bab">
+        <summary><span>BAB 3</span><strong>Sejarah</strong><small>Soal 15–20</small></summary>
+        <div class="materi-content">
+          <article class="materi-topic"><h2>1. Kerajaan Sriwijaya</h2><p>Sriwijaya adalah kerajaan bercorak Buddha yang berkembang sekitar abad ke-7 di Sumatra. Faktor perkembangannya adalah letak strategis di Selat Malaka, kekuatan maritim, penguasaan jalur pelayaran, pusat pembelajaran Buddha, dan hubungan dagang dengan bangsa asing.</p><p class="materi-note">Sriwijaya kuat sebagai kerajaan maritim karena dapat mengendalikan perdagangan dan pelayaran di kawasan strategis.</p></article>
+          <article class="materi-topic"><h2>2. Masuk dan berkembangnya Islam di Indonesia</h2><p>Islam menyebar melalui perdagangan, perkawinan, pendidikan, kesenian, dan politik. Akulturasi terjadi ketika budaya Islam berpadu dengan budaya lokal tanpa menghilangkan unsur asli.</p><p>Contohnya Masjid Menara Kudus, atap masjid bertingkat, tradisi Sekaten, dan wayang sebagai media dakwah.</p></article>
+          <article class="materi-topic"><h2>3. VOC dan monopoli perdagangan</h2><p>VOC (Vereenigde Oostindische Compagnie) didirikan pada tahun 1602 untuk memperoleh keuntungan dari perdagangan, terutama rempah-rempah.</p><p>Hak Oktroi VOC meliputi monopoli perdagangan, membentuk tentara, mencetak uang, membuat perjanjian, menyatakan perang atau damai, dan membangun benteng. Dampaknya rakyat kehilangan kebebasan berdagang, harga dikendalikan, petani rugi, dan keuntungan lebih banyak dinikmati VOC.</p></article>
+          <article class="materi-topic"><h2>4. Sistem Tanam Paksa (Cultuurstelsel)</h2><p>Sistem ini diterapkan Johannes van den Bosch pada tahun 1830 untuk mengisi kas Belanda. Secara teori rakyat menyediakan maksimal seperlima tanah untuk tanaman ekspor, tanah dibebaskan pajak, dan rakyat tanpa tanah bekerja dalam batas waktu tertentu.</p><p>Dampak negatifnya adalah beban kerja meningkat, kelaparan, hilangnya kesempatan mengolah lahan sendiri, dan penderitaan rakyat. Keuntungan utama dinikmati pemerintah kolonial.</p></article>
+          <article class="materi-topic"><h2>5. Politik Etis</h2><p>Politik Etis adalah kebijakan balas budi pada awal abad ke-20. Tiga program utamanya adalah <strong>edukasi</strong> (pendidikan), <strong>irigasi</strong> (pengairan), dan <strong>emigrasi</strong> (pemindahan penduduk dari wilayah padat).</p><p>Dampaknya antara lain muncul masyarakat terpelajar, kesadaran nasional, organisasi pergerakan, dan perkembangan pendidikan.</p></article>
+          <article class="materi-topic"><h2>6. Pergerakan Nasional Indonesia</h2><p>Pergerakan nasional menggunakan organisasi dan pendidikan untuk mencapai kemerdekaan, berbeda dari perjuangan sebelumnya yang bersifat kedaerahan.</p><div class="materi-table-wrap"><table class="materi-table"><thead><tr><th>Organisasi</th><th>Tahun</th><th>Tokoh</th></tr></thead><tbody><tr><td>Budi Utomo</td><td>1908</td><td>Dr. Soetomo</td></tr><tr><td>Sarekat Islam</td><td>1912</td><td>H.O.S. Tjokroaminoto</td></tr><tr><td>Indische Partij</td><td>1912</td><td>Tiga Serangkai</td></tr><tr><td>Muhammadiyah</td><td>1912</td><td>K.H. Ahmad Dahlan</td></tr><tr><td>Perhimpunan Indonesia</td><td>1925</td><td>Mohammad Hatta</td></tr></tbody></table></div><p><strong>Budi Utomo</strong> didirikan 20 Mei 1908 dan berfokus pada pendidikan serta kebudayaan. <strong>Sumpah Pemuda</strong> pada 28 Oktober 1928 berisi satu tanah air, satu bangsa, dan satu bahasa persatuan Indonesia.</p></article>
+        </div>
+      </details>
+
+      <details class="materi-bab">
+        <summary><span>BAB 4</span><strong>Rangkuman konsep penting</strong><small>Kata kunci cepat</small></summary>
+        <div class="materi-content"><div class="materi-table-wrap"><table class="materi-table"><thead><tr><th>Istilah</th><th>Kata kunci</th></tr></thead><tbody><tr><td>Konektivitas</td><td>Keterhubungan wilayah</td></tr><tr><td>Urbanisasi</td><td>Desa menuju kota</td></tr><tr><td>Alih fungsi lahan</td><td>Perubahan penggunaan lahan</td></tr><tr><td>Mitigasi</td><td>Mengurangi risiko sebelum bencana</td></tr><tr><td>Rehabilitasi</td><td>Pemulihan setelah bencana</td></tr><tr><td>Akulturasi</td><td>Budaya berpadu, unsur lama tetap ada</td></tr><tr><td>Asimilasi</td><td>Budaya melebur</td></tr><tr><td>Akomodasi</td><td>Meredakan pertentangan</td></tr><tr><td>Kontravensi</td><td>Pertentangan tersembunyi</td></tr><tr><td>Mobilitas sosial</td><td>Perpindahan status</td></tr><tr><td>Diskriminasi</td><td>Perlakuan tidak adil</td></tr><tr><td>Integrasi sosial</td><td>Penyatuan masyarakat</td></tr><tr><td>Modernisasi</td><td>Perubahan menuju modern</td></tr><tr><td>Globalisasi</td><td>Hubungan antarnegara</td></tr><tr><td>Digitalisasi</td><td>Pemanfaatan teknologi digital</td></tr><tr><td>VOC</td><td>Monopoli perdagangan</td></tr><tr><td>Tanam Paksa</td><td>Cultuurstelsel, 1830</td></tr><tr><td>Politik Etis</td><td>Edukasi, irigasi, emigrasi</td></tr><tr><td>Budi Utomo</td><td>Kebangkitan Nasional, 1908</td></tr><tr><td>Sumpah Pemuda</td><td>Persatuan bangsa, 1928</td></tr></tbody></table></div></div>
+      </details>
+
+      <section class="materi-latihan">
+        <p class="eyebrow">BAB 5 · Latihan pemahaman</p>
+        <h2>Siap menguji pemahaman?</h2>
+        <p>Kuis berisi 10 soal dengan tingkat kesulitan menengah hingga sulit. Soal memakai pendekatan analisis C4–C5, jadi pahami hubungan sebab-akibat dan penerapan konsepnya.</p>
+        <button class="btn" id="mulai-kuis" type="button">Mulai Kuis</button>
+      </section>
+    </div>
+  </section>
+
+  <section class="quiz-shell quiz-view" id="quiz-view" aria-labelledby="judul-kuis" hidden>
+    <div class="quiz-page-title">
+      <p class="eyebrow">Simulasi ujian IPS</p>
+      <h1 id="judul-kuis" class="disp" tabindex="-1">Uji pengetahuanmu.</h1>
+      <p>Jawab 10 soal yang dipilih secara acak dari bank soal.</p>
+      <button class="btn btn-quiet" id="kembali-materi" type="button">Kembali ke materi</button>
+    </div>
+    <div class="quiz" id="quiz"></div>
+  </section>
+</main>
+
+<script src="data.js"></script>
+<script src="quiz.js"></script>
+<script src="site-effects.js"></script>
+</body>
+</html>
